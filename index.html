@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>John Buabua | Full Stack Developer</title>
+
+<meta name="description" content="John Buabua - Full Stack Developer | VBA Excel Expert | Web3 Developer">
+<meta property="og:title" content="John Buabua Portfolio">
+<meta property="og:description" content="Full Stack Developer - VBA Excel Expert - Web3 Enthusiast">
+<meta property="og:type" content="website">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- EMAILJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+emailjs.init("YOUR_PUBLIC_KEY"); // 🔥 Remplace par ta clé EmailJS
+})();
+</script>
+
+<style>
+/* TON CSS RESTE IDENTIQUE */
+:root{
+--bg:#0f2027;
+--bg2:#203a43;
+--text:white;
+--accent:#00f5ff;
+--card:rgba(255,255,255,0.05);
+}
+body.light{
+--bg:#f4f4f4;
+--bg2:#ffffff;
+--text:#111;
+--card:rgba(0,0,0,0.05);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;scroll-behavior:smooth}
+body{background:linear-gradient(to right,var(--bg),var(--bg2));color:var(--text);overflow-x:hidden}
+canvas{position:fixed;top:0;left:0;z-index:-1}
+
+nav{
+position:fixed;width:100%;display:flex;justify-content:space-between;
+padding:20px 10%;backdrop-filter:blur(10px);background:rgba(0,0,0,.3);z-index:1000
+}
+nav ul{display:flex;gap:20px;list-style:none}
+nav a{text-decoration:none;color:var(--text);transition:.3s}
+nav a:hover{color:var(--accent)}
+.toggle{cursor:pointer;background:var(--accent);padding:6px 15px;border-radius:20px}
+.lang{cursor:pointer;background:white;color:black;padding:6px 15px;border-radius:20px}
+
+header{
+height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center
+}
+header h1{font-size:55px}
+.typing{color:var(--accent);font-size:22px;margin-top:10px;height:30px}
+
+section{padding:100px 10%}
+.title{font-size:35px;margin-bottom:40px;border-left:5px solid var(--accent);padding-left:15px}
+
+.skills,.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:var(--card);padding:30px;border-radius:20px;transition:.4s}
+.card:hover{transform:translateY(-10px);box-shadow:0 0 20px var(--accent)}
+
+.counter{font-size:40px;color:var(--accent)}
+
+form{display:flex;flex-direction:column;gap:15px}
+input,textarea{padding:12px;border:none;border-radius:10px;outline:none}
+button{padding:12px;background:var(--accent);border:none;border-radius:20px;cursor:pointer}
+
+.whatsapp{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:white;
+padding:15px;border-radius:50%;
+font-size:22px;text-decoration:none;
+box-shadow:0 0 15px #25D366;
+}
+
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px}
+.project img{width:100%;height:250px;object-fit:cover;border-radius:20px}
+footer{text-align:center;padding:40px}
+</style>
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<nav>
+<h3>JB</h3>
+<ul>
+<li><a href="#">Accueil</a></li>
+<li><a href="#projects">Projets</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="https://linkedin.com/in/YOUR_PROFILE" target="_blank">LinkedIn</a></li>
+<li><a href="CV.pdf" target="_blank">CV</a></li>
+</ul>
+<div class="toggle" onclick="toggleMode()">Mode</div>
+<div class="lang" onclick="toggleLang()">FR / EN</div>
+</nav>
+
+<header>
+<h1>John Buabua</h1>
+<div class="typing" id="typing"></div>
+</header>
+
+<section>
+<h2 class="title" id="statTitle">Statistiques</h2>
+<div class="stats">
+<div class="card"><div class="counter" data-target="5">0</div><p class="statText">Années d'expérience</p></div>
+<div class="card"><div class="counter" data-target="50">0</div><p class="statText">Projets réalisés</p></div>
+<div class="card"><div class="counter" data-target="100">0</div><p class="statText">Clients satisfaits %</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">Projets</h2>
+<div class="projects">
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0">
+</div>
+</section>
+<section id="projects">
+    <h2 class="title">Projets Informatiques</h2>
+    
+    <div class="projects">
+    
+    <div class="card">
+    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71">
+    <h3>Dashboard Automatisé VBA Excel</h3>
+    <p>Système complet d’automatisation de rapports financiers avec génération dynamique de graphiques, filtres intelligents et export PDF automatique.</p>
+    <p><strong>Technologies :</strong> VBA, Excel, Power Query</p>
+    <button onclick="alert('Projet professionnel - Démonstration sur demande')">Voir projet</button>
+    </div>
+    
+    <div class="card">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+    <h3>Application Web de Gestion</h3>
+    <p>Plateforme web permettant la gestion de clients, facturation et statistiques en temps réel avec interface responsive moderne.</p>
+    <p><strong>Technologies :</strong> HTML, CSS, JavaScript</p>
+    <button onclick="alert('Projet Web complet')">Voir projet</button>
+    </div>
+    
+    <div class="card">
+    <img src="https://images.unsplash.com/photo-1581092918484-8313c4c7b43d">
+    <h3>Application Mobile Restaurant & Fermier</h3>
+    <p>Application mobile connectant restaurants et fermiers pour publication de produits, commandes en ligne et suivi des livraisons.</p>
+    <p><strong>Technologies :</strong> Flutter, Firebase</p>
+    <button onclick="alert('Application mobile multiplateforme')">Voir projet</button>
+    </div>
+    
+    <div class="card">
+    <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0">
+    <h3>Plateforme Web3 Blockchain</h3>
+    <p>Développement d’un système décentralisé utilisant Smart Contracts pour validation sécurisée de transactions numériques.</p>
+    <p><strong>Technologies :</strong> Solidity, Web3.js</p>
+    <button onclick="alert('Prototype Web3 sécurisé')">Voir projet</button>
+    </div>
+    
+    </div>
+    </section>
+<section id="contact">
+<h2 class="title">Contact</h2>
+<form onsubmit="sendMail(event)">
+<input type="text" name="name" placeholder="Votre nom" required>
+<input type="email" name="email" placeholder="Votre email" required>
+<textarea name="message" rows="5" placeholder="Votre message"></textarea>
+<button type="submit">Envoyer</button>
+</form>
+</section>
+
+<footer>© 2026 John Buabua - International Portfolio</footer>
+
+<a class="whatsapp" href="https://wa.me/243XXXXXXXXX" target="_blank">💬</a>
+
+<script>
+
+/* DARK MODE */
+function toggleMode(){document.body.classList.toggle("light")}
+
+/* LANGUAGE SWITCH */
+let lang="fr";
+function toggleLang(){
+if(lang==="fr"){
+document.getElementById("statTitle").innerText="Statistics";
+document.querySelectorAll(".statText")[0].innerText="Years of experience";
+document.querySelectorAll(".statText")[1].innerText="Completed projects";
+document.querySelectorAll(".statText")[2].innerText="Satisfied clients %";
+lang="en";
+}else{
+document.getElementById("statTitle").innerText="Statistiques";
+document.querySelectorAll(".statText")[0].innerText="Années d'expérience";
+document.querySelectorAll(".statText")[1].innerText="Projets réalisés";
+document.querySelectorAll(".statText")[2].innerText="Clients satisfaits %";
+lang="fr";
+}
+}
+
+/* EMAILJS */
+function sendMail(e){
+e.preventDefault();
+emailjs.send("YOUR_SERVICE_ID","YOUR_TEMPLATE_ID",{
+from_name:e.target.name.value,
+from_email:e.target.email.value,
+message:e.target.message.value
+}).then(function(){
+alert("Message envoyé !");
+});
+}
+
+/* TYPING */
+const textArray=["Expert VBA Excel","Full Stack Developer","Web3 Enthusiast","Mobile App Developer"];
+let i=0,j=0,isDeleting=false;
+function type(){
+let current=textArray[i];
+document.getElementById("typing").textContent=current.substring(0,j);
+if(!isDeleting && j<current.length){j++}
+else if(isDeleting && j>0){j--}
+else if(j==current.length){isDeleting=true;setTimeout(()=>{},1000)}
+else{isDeleting=false;i=(i+1)%textArray.length}
+setTimeout(type,isDeleting?50:100)
+}
+type();
+
+/* COUNTER */
+document.querySelectorAll(".counter").forEach(counter=>{
+let update=()=>{
+let target=+counter.getAttribute("data-target");
+let count=+counter.innerText;
+let inc=target/100;
+if(count<target){counter.innerText=Math.ceil(count+inc);setTimeout(update,20)}
+else{counter.innerText=target}
+}
+update();
+});
+
+/* PARTICLES */
+const canvas=document.getElementById("particles");
+const ctx=canvas.getContext("2d");
+canvas.width=innerWidth;canvas.height=innerHeight;
+let particles=[];
+class P{constructor(){this.x=Math.random()*canvas.width;this.y=Math.random()*canvas.height;this.s=Math.random()*2;this.dx=Math.random()-.5;this.dy=Math.random()-.5}
+update(){this.x+=this.dx;this.y+=this.dy;if(this.x<0||this.x>canvas.width)this.dx*=-1;if(this.y<0||this.y>canvas.height)this.dy*=-1}
+draw(){ctx.fillStyle="#00f5ff";ctx.beginPath();ctx.arc(this.x,this.y,this.s,0,Math.PI*2);ctx.fill()}}
+for(let i=0;i<120;i++){particles.push(new P())}
+function animate(){ctx.clearRect(0,0,canvas.width,canvas.height);particles.forEach(p=>{p.update();p.draw()});requestAnimationFrame(animate)}
+animate();
+
+</script>
+
+</body>
+</html>
